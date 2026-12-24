@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PORT°273 — Kyiv Art Cluster</title><link rel="stylesheet" href="style.css">
+<body id="top">
+<header><a class="brand" href="#top">PORT°273</a><nav><a href="#about">About</a><a href="#spaces">Spaces</a><a href="#events">Events</a><a href="#contact">Contact</a></nav><a class="btn" href="#booking">Book space</a></header>
+<main>
+<section class="hero"><div><h1>PORT°273 — Where Culture Breathes New Life.</h1>
+<p>A multifunctional art cluster housed in a renovated industrial warehouse in Podil. Four adaptable zones for your exhibitions, events, photo shoots, and work — featuring preserved industrial aesthetics and professional equipment.</p>
+<a class="btn" href="#about">Explore PORT°273</a></div>
+<div class="photo"><img src="assets/d13e79ac6ffcdb1c.png" alt="Sunlit industrial gallery"><a href="#events"><strong>NEXT EVENT /</strong>May 25 — Indie Vinyl Market</a></div></section>
+<section id="about"><div><h2>History Meets the Future.</h2>
+<p>Born from the concrete bones of an old industrial warehouse, PORT°273 is now Kyiv’s most vibrant cultural hub.</p>
+<p>A space where art installations rise against raw brick walls, cafés hum with third-wave coffee conversations, and indie bands light up underground stages.</p>
+<p>We are the playground for the avant-garde, the curious, and the unapologetically creative.</p></div>
+<div><img src="assets/a81d2ea2af45fec0.png" alt="Art installations"><img src="assets/661c84d75ab9037a.png" alt="Café seating"></div></section>
+<section id="spaces"><h2>Find your perfect space.</h2><div class="gallery">
+<article id="space0"><img src="assets/f61c01791d62b28e.png" alt=""><h3>The Gallery Hall</h3>Ideal for exhibitions and photo shoots.</article>
+<article id="space1"><img src="assets/7f8a62a3dcea2d26.png" alt=""><h3>The Black Box</h3>A minimalist stage for performance art and experimental theater.</article>
+<article id="space2"><img src="assets/f4bbcdaef2394653.png" alt=""><h3>Co-Work Lounge</h3>Designed for startups and creators to connect and build.</article>
+<article id="space3"><img src="assets/78886ffa5c739bbb.png" alt=""><h3>The Rooftop Terrace</h3>Open-air views for summer pop-ups and concerts.</article>
+</div></section>
+<section id="events" aria-label="Events"><div class="cards">
+<article><img src="assets/8d47e44271409b84.png" alt=""><time>May<br>25</time><h3>Indie Vinyl Market</h3><span>Market</span><span>Vinyl</span><span>Music</span></article>
+<article><img src="assets/362f02aaad2dc107.png" alt=""><time>June<br>3</time><h3>Rooftop Jazz & Cocktails Night</h3><span>Concert</span><span>Jazz</span></article>
+<article><img src="assets/c358f453340829b4.png" alt=""><time>June<br>15</time><h3>Art Installation: “Concrete Dreams” Opening</h3><span>Exhibition</span><span>Art</span></article>
+</div><button onclick="schedule.showModal()">See All Events</button></section>
+<section class="partners" aria-label="Partners"><img src="assets/8719a5a5442ba98d.png" alt="balbek bureau"><img src="assets/d943dbffb2a924b9.png" alt="atelier coffee co."><img src="assets/c61e4336df8b435a.png" alt="modern art museum"><img src="assets/82a9267b715ea115.png" alt="Kyiv Underground"></section>
+<section id="contact"><div><h2>Visit us</h2><p>Kyiv, Nyzhniy Val St., 273</p><a href="https://www.google.com/maps/search/?api=1&query=Kyiv+Nyzhniy+Val+273"><img src="assets/8a365be90763223f.png" alt="Open map of Podil"></a></div>
+<form id="booking"><h2>Book a Space or Event</h2><input placeholder="Name" aria-label="Name" required><input type="email" placeholder="Email" aria-label="Email" required><textarea placeholder="Message" aria-label="Message" required></textarea><button class="btn">Send Message</button></form></section>
+</main>
+<footer><div><a class="brand" href="#top">PORT°273</a><p>Where Culture Breathes New Life.</p></div>
+<div><b>Spaces</b><a href="#space0">Gallery Hall</a><a href="#space3">Rooftop Terrace</a><a href="#space1">Black Box</a><a href="#space2">Co-Work Lounge</a></div>
+<div><b>Connect</b><div class="icons"><img src="assets/22da0cd2df5f76dd.svg" alt=""><img src="assets/6b6be7aa25c8a14e.svg" alt=""><img src="assets/a081ec0f3a853b01.svg" alt=""></div></div>
+<form><label for="newsletter">Newsletter</label><input id="newsletter" type="email" placeholder="Your email" required></form></footer>
+<dialog id="schedule"><h3>Events</h3><p>May 25 — Indie Vinyl Market</p><p>June 3 — Rooftop Jazz & Cocktails Night</p><p>June 15 — Art Installation: “Concrete Dreams” Opening</p><button onclick="schedule.close()">Close</button></dialog>
+<dialog id="demo"><p>Portfolio demo. No data was sent.</p><button onclick="demo.close()">Close</button></dialog>
+<script>for(const form of document.forms) form.onsubmit = event => {event.preventDefault(); demo.showModal()}</script></body></html>
